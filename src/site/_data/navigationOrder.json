@@ -1,0 +1,60 @@
+{
+  "/": [
+    "home",
+    "baking",
+    "books"
+  ],
+  "/baking": [
+    "base",
+    "the goods",
+    "baked goods !",
+    "breads",
+    "cakes",
+    "cookies"
+  ],
+  "/baking/base": [
+    "brown butter chocolate chip cookies",
+    "chiffon cake",
+    "focaccia",
+    "victoria sponge"
+  ],
+  "/baking/the goods": [
+    "cardamom blackberry fig balsamic cake",
+    "earl grey roasted apple rosemary cake",
+    "jasmine matcha grape cake",
+    "lemon basil cookies",
+    "rosemary blackberry black pepper victoria sponge",
+    "rosemary olive chocolate chip cookies",
+    "strawberry cinnamon bay leaf cake"
+  ],
+  "/books": [
+    "books",
+    "collections",
+    "book collection homepage"
+  ],
+  "/books/books": [
+    "a monster calls",
+    "crying in h mart",
+    "exciting times",
+    "fruit fly",
+    "hunger",
+    "i never promised you a rose garden",
+    "lapvona",
+    "lost souls meet under a full moon",
+    "okay days",
+    "rejection",
+    "sky daddy",
+    "we'll prescribe you a cat"
+  ],
+  "/books/collections": [
+    "a protagonist is not a hero",
+    "all consuming obsession",
+    "cannibalism books",
+    "did not finish",
+    "i'm 20 and have no idea how to be alive",
+    "isolated and sexually repressed",
+    "its not a solution but a bad option",
+    "lonely in love",
+    "the grief never goes away, its just displaced"
+  ]
+}
