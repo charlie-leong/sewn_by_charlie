@@ -1,8 +1,7 @@
 ---
-{"dg-publish":true,"permalink":"/baking/base/brown-butter-chocolate-chip-cookies/","created":"2026-11-25T16:22:27.257+08:00","updated":"2026-12-20T19:09:22.149+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/baking/base/brown-butter-chocolate-chip-cookies/","created":"2026-11-25T16:22:27.257+08:00","updated":"2026-12-25T23:32:54.628+08:00","dg-note-properties":{}}
 ---
 
-https://topwithcinnamon.com/best-ever-chocolate-chip-cookies/
 ### ingredients
 - 140g butter
 - vanilla extract

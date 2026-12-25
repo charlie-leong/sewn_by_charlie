@@ -5,7 +5,7 @@
 [[green dot\|green dot]]
 [[books/books/exciting times\|exciting times]]
 [[books/books/we could be rats\|we could be rats]]
-[[paradise rot\|paradise rot]]
+[[books/books/paradise rot\|paradise rot]]
 convenience store woman
 [[books/books/okay days\|okay days]]
 [[american psycho\|american psycho]]
